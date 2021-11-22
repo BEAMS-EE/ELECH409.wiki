@@ -10,3 +10,4 @@
 Go to Simulate > Start simulation > Optimization options then select **apply full visibility to all modules** in the visibility tab
 
 
+![](https://user-images.githubusercontent.com/37769583/142858899-b9713ef3-ab6f-4979-8888-a9c639364c82.PNG)
