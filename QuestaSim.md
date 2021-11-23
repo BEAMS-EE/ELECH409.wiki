@@ -2,7 +2,7 @@
 
 * Comma missing at the end of a line.
 * Entities names spelt incorrectly. 
-* Special characters in file path (ex: é, î, …).
+* There are special symbols in your file path (e. g.: é, î, …).
 * The file that you are trying to compile is not in your project.
 
 
