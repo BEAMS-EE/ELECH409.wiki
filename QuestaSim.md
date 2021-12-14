@@ -14,8 +14,16 @@ Go to Simulate > Start simulation > Optimization options then select **apply ful
 
 # If you have the error "Error loading design"
 
-This error 
 Go to Simulate > Start simulation then select enable optimization
+
+If the error still persists, it probably comes from an error in the names of your entities, architectures, components or signals. You should check that:
+1. You don't have two entities with the same names in the same project.
+2. When declaring a component in a high-level system (for example a test bench), the component name should be the same that the corresponding sub-system’s entity. The port definitions of the component must also match the port definitions of the sub-system’s entity exactly.
+
+
+ 
 
 
 ![](https://user-images.githubusercontent.com/37769583/142858919-df871d75-0957-4369-b28e-a3b993872c67.PNG)
+
+#  
