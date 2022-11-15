@@ -1,8 +1,8 @@
 Welcome to the ELECH409 wiki!
 
 Here are the most asked questions during the labs
-* [Questions about Questa Sim](QuestaSim)
 * [Questions about VHDL](VHDL)
-* [Questions asked in the lab sessions PDFs](Others)
+* [Questions about Questa Sim (not part of the labs in 2022-2023)](QuestaSim) 
+* [Questions asked in the lab sessions PDFs (not part of the labs in 2022-2023) ](Others)
 
 
